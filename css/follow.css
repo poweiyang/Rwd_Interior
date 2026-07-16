@@ -1,0 +1,79 @@
+/*follow樣式*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+.follow-container{
+    width: 80%;
+    max-width: 1200px;
+    margin: auto;
+    /* background-color: aqua; */
+}
+.follow-text{
+    max-width: 750px;
+    width: 90%;
+    height: 230px;
+    text-align: center;
+    /* background-color: bisque; */
+    margin: auto;
+    padding: 30px;
+    
+}
+.design-text{
+    font-family: "DM Serif Display", serif;
+    font-size: 36px;
+}
+.design-img01, .design-img02 ,.design-img03, .design-img04{
+    width: 48%;  /* 建議用百分比，兩張圖才能並排 */
+    height: auto;
+}
+/* 針對第一張圖本體(角度)*/
+.design-img01 img {
+    width: 100%;
+    border-top-right-radius: 80px; 
+}
+/* 針對第二張圖本體(角度)*/
+.design-img02 img {
+    width: 100%;
+    border-top-left-radius: 80px;
+}
+/* 針對第三張圖本體(角度)*/
+.design-img03 img {
+    width: 100%;
+    border-top-right-radius: 80px; 
+}
+/* 針對第四張圖本體(角度)*/
+.design-img04 img {
+    width: 100%;
+    border-top-left-radius: 80px; 
+}
+/*第一組圖片群組*/
+.design-pic{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+
+}
+/*第二組圖片群組*/
+.design-pic02{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+/*文字群組*/
+.kitchan-text, .Kitchan-text02{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 15px 0;
+}
+
+/*按鈕樣式*/
+.arrow-icon {
+    background-color: #F4F0EC;
+    border: none;
+    border-radius: 50%;
+    font-size: 2rem;
+    padding: 5px;
+}
+
+
+

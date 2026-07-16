@@ -1,0 +1,10 @@
+/*logo樣式*/
+.logo-container{
+    width: 80%;
+    max-width: 1200px;
+    /* background-color: aquamarine; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: auto;
+}    

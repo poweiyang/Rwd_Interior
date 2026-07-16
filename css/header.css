@@ -1,0 +1,95 @@
+/*電腦版*/
+        /* * {
+            margin: 0px;
+            padding: 0px;
+        } */
+
+        /* body {
+            font-size: 14px;
+            box-sizing: border-box;
+        } */
+
+        /*主架構*/
+        .containerHeader{
+            width: 80%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        .containerHeader img {
+            display: flex;
+            width: 100px;
+            height: 50px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .search-icon {
+            display: block;
+            /*先隱藏多功能選單icon*/
+            justify-content: center;
+            align-items: center;
+        }
+
+        div.menu-icon {
+            margin-top: 15px;
+            width: 60px;
+            font-size: 15px;
+            display: none;
+            /*先隱藏多功能選單icon*/
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        .navbar>ul {
+            list-style: none;
+            /*把點消除*/
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .nav-link {
+            background-color: ;
+            display: block;
+            text-align: center;
+            width: 65px;
+            line-height: 50px;
+        }
+
+        /*手機板*/
+        @media screen and (max-width: 500px) {
+            .container {
+                flex-wrap: wrap;
+            }
+
+            .search-icon {
+                display: none;
+            }
+
+            .navbar {
+                width: 100%;
+            }
+
+
+            div.menu-icon {
+                display: flex;
+                justify-content: center;
+                align-items: center
+            }
+
+            .navbar>ul {
+                width: 100%;
+                flex-wrap: wrap;
+            }
+
+            .nav-link {
+                width: 100%;
+            }
+        }
